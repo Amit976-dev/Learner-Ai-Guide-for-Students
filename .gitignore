@@ -1,0 +1,6 @@
+.env
+__pycache__/
+debug_captures/
+.venv/
+data/
+reports/
